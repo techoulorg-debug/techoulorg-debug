@@ -4,11 +4,15 @@
 </picture>
 
 <p align="center">
-<a href="https://www.linkedin.com/company/techoul/"><img src="./assets/start.svg" height="50" alt="Start a project"></a>&nbsp;&nbsp;
-<a href="https://www.linkedin.com/company/techoul/"><img src="./assets/linkedin.svg" height="50" alt="TECHOUL on LinkedIn"></a>
+<a href="https://www.linkedin.com/company/techoul/"><img src="./assets/start.svg" height="34" alt="Start a project"></a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/company/techoul/"><img src="./assets/linkedin.svg" height="34" alt="TECHOUL on LinkedIn"></a>
 </p>
 
 **TECHOUL is a digital agency in Bengaluru.** We design and build websites, apps, software and AI tools for businesses, and help people find them.
+
+## See it in 56 seconds
+
+https://github.com/user-attachments/assets/aea24541-db32-44f4-ac0e-2a24fd8166c0
 
 ## What we do
 
@@ -177,6 +181,6 @@ Concept designs from our studio, for a marketplace, a jewellery shop and a resta
 Tell us what your business needs. A few lines are enough: what you do, what you want built, and when you need it.
 
 <p align="center">
-<a href="https://www.linkedin.com/company/techoul/"><img src="./assets/start.svg" height="50" alt="Start a project"></a>&nbsp;&nbsp;
-<a href="https://www.linkedin.com/company/techoul/"><img src="./assets/linkedin.svg" height="50" alt="TECHOUL on LinkedIn"></a>
+<a href="https://www.linkedin.com/company/techoul/"><img src="./assets/start.svg" height="34" alt="Start a project"></a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/company/techoul/"><img src="./assets/linkedin.svg" height="34" alt="TECHOUL on LinkedIn"></a>
 </p>
