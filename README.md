@@ -10,10 +10,6 @@
 
 **TECHOUL is a digital agency in Bengaluru.** We design and build websites, apps, software and AI tools for businesses, and help people find them.
 
-## See it in 56 seconds
-
-https://github.com/user-attachments/assets/aea24541-db32-44f4-ac0e-2a24fd8166c0
-
 ## What we do
 
 <table>
